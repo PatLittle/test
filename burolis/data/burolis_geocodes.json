@@ -989,6 +989,7 @@
 {"query":"address|111 washington ave, davidson, saskatchewan","match":null},
 {"query":"address|111 water st east, cornwall, ontario","match":{"coordinates":[-74.7228139,45.01652949999999],"label":"111 Water Street East, City Of Cornwall, Ontario","source":"locate"}},
 {"query":"address|111 water street east, cornwall, ontario","match":{"coordinates":[-74.7228139,45.01652949999999],"label":"111 Water Street East, City Of Cornwall, Ontario","source":"locate"}},
+{"query":"address|111 water street, saint john, new brunswick","match":null},
 {"query":"address|111-7095 boul gouin e, montreal, quebec","match":null},
 {"query":"address|1111 boul jutras e, victoriaville, quebec","match":{"coordinates":[-71.9291557590354,46.062802910537485],"label":"1111 Boulevard Jutras Est, Victoriaville, Quebec","source":"locate"}},
 {"query":"address|1111 davis dr, newmarket, ontario","match":{"coordinates":[-79.43082285,44.06603605000001],"label":"1111 Davis Drive, Town Of Newmarket, Ontario","source":"locate"}},
