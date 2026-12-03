@@ -8456,7 +8456,7 @@
         "email_fr": "paris-consulaire@international.gc.ca",
         "website_en": "https://www.international.gc.ca/country-pays/france/paris.aspx?lang=eng",
         "website_fr": "https://www.international.gc.ca/country-pays/france/paris.aspx?lang=fra",
-        "passport_services": true,
+        "passport_services": false,
         "honorary_consul": false,
         "partner_office": false,
         "host_country": "France",
@@ -8498,7 +8498,7 @@
         "marker-size": "large",
         "marker-symbol": "9",
         "marker-label": "9",
-        "marker-color": "#d71920"
+        "marker-color": "#2563eb"
       }
     },
     {
@@ -18813,8 +18813,8 @@
         "city_fr": "Denver",
         "office_type_en": "Consulate General of Canada",
         "office_type_fr": "Consulat général du Canada",
-        "address_en": "1001 17th St., Suite 720, Denver, Colorado, U.S.A., 80202",
-        "address_fr": "1001 17th St., Suite 720, Denver, Colorado, États-Unis, 80202",
+        "address_en": "1001 17th St., Denver, Colorado, U.S.A., 80202",
+        "address_fr": "1001 17th St., Denver, Colorado, États-Unis, 80202",
         "telephone_en": "1-844-880-6519",
         "telephone_fr": "1-844-880-6519",
         "email_en": "ccs.scc@international.gc.ca",
