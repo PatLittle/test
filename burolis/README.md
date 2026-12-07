@@ -7,13 +7,13 @@ English and French results, merges them on `serviceId`, and keeps separate
 
 ## Current snapshot
 
-Updated in UTC on **2026-11-30**. Change detected: **yes**.
+Updated in UTC on **2026-12-07**. Change detected: **yes**.
 
 | Measure | Count |
 | --- | ---: |
-| English records | 10,653 |
-| French records | 10,653 |
-| Merged services | 10,653 |
+| English records | 10,629 |
+| French records | 10,629 |
+| Merged services | 10,629 |
 | Institution codes | 195 |
 | Provision values | 62 |
 
@@ -22,18 +22,18 @@ Updated in UTC on **2026-11-30**. Change detected: **yes**.
 ```mermaid
 pie showData
     title Services by provision
-    "5-1-h-i" : 4052
-    "5-1-c" : 1064
+    "5-1-h-i" : 4050
+    "5-1-c" : 1063
     "5-1-b" : 842
-    "5-1-a" : 799
-    "5-1-h.1" : 470
-    "6-1-a" : 326
+    "5-1-a" : 798
+    "5-1-h.1" : 471
+    "6-1-a" : 325
     "5-1-h-iii" : 297
     "10-a" : 235
     "22-a" : 226
     "22" : 221
-    "7-2" : 186
     "11-a-ii" : 171
+    "7-2" : 168
     "5-1-e" : 162
     "5-1-j" : 143
     "7-1" : 118
@@ -41,7 +41,7 @@ pie showData
     "11-b" : 114
     "7-4-c-i" : 106
     "5-1-o" : 103
-    "5-3" : 101
+    "5-3" : 100
     "5-1-l" : 83
     "9-a" : 81
     "5-1-i" : 60
@@ -68,13 +68,13 @@ pie showData
     "7-4-d-ii" : 9
     "6-2-a" : 7
     "9-f" : 6
-    "5-2" : 5
+    "5-1-k" : 5
     "9-b" : 5
-    "5-1-k" : 4
     "7-4-a-ii" : 4
     "7-4-c-iii" : 4
     "7-4-d-i" : 4
     "11-a-iii" : 3
+    "5-2" : 3
     "5-3.1" : 2
     "7-4-b" : 2
     "8-a" : 2
@@ -91,10 +91,10 @@ pie showData
 ```mermaid
 pie showData
     title Services by language obligation ID
-    "2" : 5250
-    "1" : 4251
+    "2" : 5228
+    "1" : 4250
     "3" : 1150
-    "4" : 2
+    "4" : 1
 ```
 
 ## Top 25 institutions by service count
@@ -105,8 +105,8 @@ Labels use the source `institutionCode` field.
 xychart-beta
     title "Top 25 institutions by service count"
     x-axis ["CPO", "RCM", "AIR", "CSD", "PEN", "BSF", "EXT", "CAP", "DND", "DFO", "DOE", "FBD", "ICA", "IMC", "FCC", "MOT", "VIA", "DVA", "CTA", "SVC", "NHW", "DUS", "AGR", "CBC", "RSN"]
-    y-axis "Services" 0 --> 5952
-    bar [5952, 783, 421, 350, 294, 229, 185, 180, 139, 137, 134, 106, 106, 102, 100, 83, 79, 78, 74, 58, 57, 53, 45, 43, 39]
+    y-axis "Services" 0 --> 5950
+    bar [5950, 783, 403, 349, 294, 229, 185, 180, 139, 137, 134, 106, 106, 102, 100, 83, 79, 78, 74, 58, 57, 53, 45, 43, 39]
 ```
 
 ## Data files
